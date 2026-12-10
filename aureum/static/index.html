@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aureum — Quiet Infrastructure for Financial Inclusion &amp; Fraud Protection</title>
+  <meta
+    name="description"
+    content="Aureum is an editorial financial inclusion platform delivering transparent personal finance diagnostics, deterministic fraud detection, offline-ready digital banking access, and plain-language financial literacy."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..500;1,9..40,300&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/styles/aureum.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Primary navigation">
+      <a href="#hero" class="nav-brand" data-rev>Aureum</a>
+      <ul class="nav-links">
+        <li><a href="#instruments" data-rev>Instruments</a></li>
+        <li><a href="#method" data-rev>Method</a></li>
+        <li><a href="#workbench" data-rev>Workbench</a></li>
+        <li><a href="#terms" data-rev>Benchmarks</a></li>
+        <li><a href="#faq" data-rev>FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Stage 1: Serif Hero on four variables -->
+    <section id="hero" class="stage stage--hero" aria-labelledby="hero-wordmark">
+      <div class="sticky-stage sticky-stage--dark">
+        <canvas id="hero-canvas" class="stage-canvas" aria-hidden="true"></canvas>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <div class="container hero-layout">
+          <p class="mono-strap" data-rev>
+            FINTECH &amp; FINANCIAL INCLUSION BUREAU · EST. 2026
+          </p>
+
+          <div class="hero-wordmark-wrap">
+            <h1 id="hero-wordmark" class="hero-wordmark">
+              Aur<em class="ice-mark">eum</em>
+            </h1>
+          </div>
+
+          <div class="hero-footer-row">
+            <p class="hero-lede" data-split>
+              Transparent personal finance, deterministic fraud protection, and low-bandwidth digital banking access built so every household can read, verify, and keep what it earns.
+            </p>
+            <div class="hero-actions">
+              <a href="#workbench" class="btn btn--ice" data-rev>
+                Open Field Workbench
+              </a>
+              <a href="#instruments" class="btn btn--ghost-dark" data-rev>
+                Inspect Five Instruments
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 2: Horizontal Catalogue Rail -->
+    <section id="instruments" class="stage stage--rail" aria-labelledby="rail-heading">
+      <div class="sticky-stage sticky-stage--warm">
+        <div class="container rail-header">
+          <h2 id="rail-heading" class="section-title" data-split>
+            Five instruments for <em>financial agency.</em>
+          </h2>
+          <p class="mono-strap rail-count" data-rev>
+            01 — 05 / CORE ARCHITECTURE
+          </p>
+        </div>
+
+        <div class="rail-viewport">
+          <div id="rail-track" class="rail-track">
+            <article class="rail-item" data-rev>
+              <canvas
+                class="plate-canvas"
+                data-plate-index="0"
+                role="img"
+                aria-label="Harmonic plate 01 representing Cashflow Ledger"
+              ></canvas>
+              <div class="rail-meta">
+                <p class="mono-strap" data-rev>01 · PERSONAL FINANCE</p>
+                <h3 class="item-name" data-rev>Cashflow Ledger</h3>
+                <p class="item-note" data-rev>
+                  Maps irregular income against essentials and surfaces silent overdraft or remittance fee leakage.
+                </p>
+                <button type="button" class="link-action" data-workbench-target="finance" data-rev>
+                  Launch Analyzer
+                </button>
+              </div>
+            </article>
+
+            <article class="rail-item" data-rev>
+              <canvas
+                class="plate-canvas"
+                data-plate-index="1"
+                role="img"
+                aria-label="Harmonic plate 02 representing Sentinel Pulse"
+              ></canvas>
+              <div class="rail-meta">
+                <p class="mono-strap" data-rev>02 · FRAUD DETECTION</p>
+                <h3 class="item-name" data-rev>Sentinel Pulse</h3>
+                <p class="item-note" data-rev>
+                  Scores transaction velocity, SIM swaps, and corridor drift locally before settlement leaves the account.
+                </p>
+                <button type="button" class="link-action" data-workbench-target="fraud" data-rev>
+                  Launch Shield
+                </button>
+              </div>
+            </article>
+
+            <article class="rail-item" data-rev>
+              <canvas
+                class="plate-canvas"
+                data-plate-index="2"
+                role="img"
+                aria-label="Harmonic plate 03 representing Open Rail"
+              ></canvas>
+              <div class="rail-meta">
+                <p class="mono-strap" data-rev>03 · DIGITAL ACCESS</p>
+                <h3 class="item-name" data-rev>Open Rail</h3>
+                <p class="item-note" data-rev>
+                  Progressive KYC and offline-first USSD routing designed for zero-minimum accounts on low bandwidth.
+                </p>
+                <button type="button" class="link-action" data-workbench-target="inclusion" data-rev>
+                  Assess Readiness
+                </button>
+              </div>
+            </article>
+
+            <article class="rail-item" data-rev>
+              <canvas
+                class="plate-canvas"
+                data-plate-index="3"
+                role="img"
+                aria-label="Harmonic plate 04 representing Plain Terms"
+              ></canvas>
+              <div class="rail-meta">
+                <p class="mono-strap" data-rev>04 · FINANCIAL LITERACY</p>
+                <h3 class="item-name" data-rev>Plain Terms</h3>
+                <p class="item-note" data-rev>
+                  Translates APR, compounding drag, and minimum-balance clauses into plain household arithmetic.
+                </p>
+                <button type="button" class="link-action" data-workbench-target="finance" data-rev>
+                  Compare Compounding
+                </button>
+              </div>
+            </article>
+
+            <article class="rail-item" data-rev>
+              <canvas
+                class="plate-canvas"
+                data-plate-index="4"
+                role="img"
+                aria-label="Harmonic plate 05 representing Commons Buffer"
+              ></canvas>
+              <div class="rail-meta">
+                <p class="mono-strap" data-rev>05 · EMERGENCY RESERVE</p>
+                <h3 class="item-name" data-rev>Commons Buffer</h3>
+                <p class="item-note" data-rev>
+                  Calculates exact three-month stability targets so micro-savings build resilience without lockup penalties.
+                </p>
+                <button type="button" class="link-action" data-workbench-target="inclusion" data-rev>
+                  Check Savings Floor
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 3: Process stage with redrawn diagram -->
+    <section id="method" class="stage stage--process" aria-labelledby="process-heading">
+      <div class="sticky-stage sticky-stage--dark">
+        <div class="container process-grid">
+          <div class="process-left">
+            <h2 id="process-heading" class="section-title section-title--dark" data-split>
+              Four disciplines <em class="ice-mark">of inclusion.</em>
+            </h2>
+
+            <div class="process-steps" role="list" aria-label="Four inclusion disciplines">
+              <button
+                type="button"
+                class="process-step is-lit is-active"
+                data-step-index="0"
+                aria-pressed="true"
+                data-rev
+              >
+                <span class="mono-strap step-num" data-rev>01 · DIAGNOSE</span>
+                <span class="step-title" data-rev>Map cashflow &amp; silent fees</span>
+                <span class="step-desc" data-rev>
+                  Separate fixed essentials from hidden overdraft, cash-agent, and remittance drag before recommending credit.
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="process-step"
+                data-step-index="1"
+                aria-pressed="false"
+                data-rev
+              >
+                <span class="mono-strap step-num" data-rev>02 · DETECT</span>
+                <span class="step-title" data-rev>Isolate anomalous velocity</span>
+                <span class="step-desc" data-rev>
+                  Score spend spikes, new payees, and SIM or device drift in plain, auditable points rather than opaque black boxes.
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="process-step"
+                data-step-index="2"
+                aria-pressed="false"
+                data-rev
+              >
+                <span class="mono-strap step-num" data-rev>03 · UNLOCK</span>
+                <span class="step-title" data-rev>Route around access barriers</span>
+                <span class="step-desc" data-rev>
+                  Match each household to offline USSD, lightweight mobile, or full digital rails based on real connectivity and ID tier.
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="process-step"
+                data-step-index="3"
+                aria-pressed="false"
+                data-rev
+              >
+                <span class="mono-strap step-num" data-rev>04 · SETTLE</span>
+                <span class="step-title" data-rev>Compound plain-language literacy</span>
+                <span class="step-desc" data-rev>
+                  Turn reclaimed fees into a measured three-month stability buffer with clear APR and opportunity-cost math.
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="process-right">
+            <div class="process-index-row">
+              <span class="mono-strap" data-rev>ACTIVE DISCIPLINE</span>
+              <span id="process-numeral" class="process-numeral ice-mark" aria-live="polite">01</span>
+            </div>
+            <div class="process-canvas-frame">
+              <canvas
+                id="process-canvas"
+                class="process-canvas"
+                role="img"
+                aria-live="polite"
+                aria-label="Diagram for step 01: six concentric pulsing rings representing cashflow diagnosis"
+              ></canvas>
+            </div>
+            <p id="process-caption" class="mono-strap process-caption" aria-live="polite">
+              FIGURE 01 — CONCENTRIC CASHFLOW RINGS
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stage 4: Parallax plate and closing statement -->
+    <section id="closing" class="stage stage--parallax" aria-labelledby="closing-statement">
+      <div class="sticky-stage sticky-stage--paper">
+        <canvas id="parallax-canvas" class="parallax-canvas" aria-hidden="true"></canvas>
+        <div class="container parallax-content">
+          <p class="mono-strap" data-rev>THE AUREUM STANDARD</p>
+          <h2 id="closing-statement" class="closing-statement" data-split>
+            Clarity is the first <em>form of access.</em>
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 5: Three-column editorial statement -->
+    <section id="pillars" class="band band--stone" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="band-header">
+          <p class="mono-strap" data-rev>WHY FINANCIAL INCLUSION FAILS — AND HOW WE BUILD AROUND IT</p>
+          <h2 id="pillars-heading" class="section-title" data-split>
+            Three commitments to <em>ordinary households.</em>
+          </h2>
+        </div>
+
+        <div class="three-col-grid">
+          <article class="statement-col" data-rev>
+            <p class="mono-strap" data-rev>I · PERSONAL FINANCE</p>
+            <h3 class="col-head" data-split>Zero-minimum math</h3>
+            <p class="col-body" data-split>
+              Predatory maintenance penalties fall hardest on irregular earners. Aureum models true monthly burn, debt APR drag, and ten-year fee compounding in transparent figures.
+            </p>
+          </article>
+
+          <article class="statement-col" data-rev>
+            <p class="mono-strap" data-rev>II · FRAUD PROTECTION</p>
+            <h3 class="col-head" data-split>Auditable anomaly scoring</h3>
+            <p class="col-body" data-split>
+              First-time digital users are both prime fraud targets and frequently blocked by false positives. Every risk score explains the exact signals behind hold or step-up prompts.
+            </p>
+          </article>
+
+          <article class="statement-col" data-rev>
+            <p class="mono-strap" data-rev>III · DIGITAL ACCESS</p>
+            <h3 class="col-head" data-split>Low-bandwidth rails</h3>
+            <p class="col-body" data-split>
+              Inclusion cannot assume fiber internet or a passport. Progressive KYC and USSD-compatible verification bring secure ledger access to any handset.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 6: Interactive FinTech & Inclusion Workbench -->
+    <section id="workbench" class="band band--paper" aria-labelledby="workbench-heading">
+      <div class="container">
+        <div class="band-header">
+          <p class="mono-strap" data-rev>INTERACTIVE FIELD DESK · VALIDATED CLIENT &amp; API ENGINE</p>
+          <h2 id="workbench-heading" class="section-title" data-split>
+            Test your numbers in <em>real time.</em>
+          </h2>
+        </div>
+
+        <div class="workbench-shell">
+          <div class="workbench-tabs" role="tablist" aria-label="Aureum diagnostic instruments">
+            <button
+              type="button"
+              id="tab-finance"
+              class="wb-tab is-selected"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-finance"
+              data-panel="finance"
+              data-rev
+            >
+              01 · Cashflow &amp; Fee Analyzer
+            </button>
+            <button
+              type="button"
+              id="tab-fraud"
+              class="wb-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-fraud"
+              data-panel="fraud"
+              data-rev
+            >
+              02 · Fraud Anomaly Shield
+            </button>
+            <button
+              type="button"
+              id="tab-inclusion"
+              class="wb-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-inclusion"
+              data-panel="inclusion"
+              data-rev
+            >
+              03 · Digital Access Readiness
+            </button>
+          </div>
+
+          <!-- Panel 1: Personal Finance & Literacy -->
+          <div
+            id="panel-finance"
+            class="wb-panel"
+            role="tabpanel"
+            aria-labelledby="tab-finance"
+          >
+            <form id="finance-form" class="wb-grid" novalidate>
+              <div class="wb-inputs">
+                <p class="mono-strap">HOUSEHOLD INPUTS (USD EQUIVALENT)</p>
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="fin-income">Monthly Net Income</label>
+                    <input id="fin-income" name="monthly_income" type="number" min="1" max="1000000" step="0.01" value="2400" required />
+                  </div>
+                  <div class="field">
+                    <label for="fin-essentials">Essential Living Costs</label>
+                    <input id="fin-essentials" name="essential_expenses" type="number" min="0" max="1000000" step="0.01" value="1350" required />
+                  </div>
+                  <div class="field">
+                    <label for="fin-debt">Monthly Debt Payments</label>
+                    <input id="fin-debt" name="debt_payments" type="number" min="0" max="1000000" step="0.01" value="280" required />
+                  </div>
+                  <div class="field">
+                    <label for="fin-fees">Monthly Bank / Transfer Fees</label>
+                    <input id="fin-fees" name="monthly_fees" type="number" min="0" max="50000" step="0.01" value="38" required />
+                  </div>
+                  <div class="field">
+                    <label for="fin-savings">Emergency Savings Balance</label>
+                    <input id="fin-savings" name="emergency_savings" type="number" min="0" max="10000000" step="0.01" value="1800" required />
+                  </div>
+                  <div class="field">
+                    <label for="fin-apr">Weighted Debt APR (%)</label>
+                    <input id="fin-apr" name="debt_apr_percent" type="number" min="0" max="500" step="0.1" value="21.5" required />
+                  </div>
+                </div>
+                <div class="wb-actions">
+                  <button type="submit" class="btn btn--ice">Run Cashflow Diagnostic</button>
+                  <span id="finance-status" class="mono-strap wb-status" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div id="finance-results" class="wb-results" aria-live="polite">
+                <p class="mono-strap">DIAGNOSTIC LEDGER</p>
+                <p class="result-placeholder">Submit household figures to compute runway, fee compounding, and literacy guidance.</p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Panel 2: Fraud Anomaly Shield -->
+          <div
+            id="panel-fraud"
+            class="wb-panel"
+            role="tabpanel"
+            aria-labelledby="tab-fraud"
+            hidden
+          >
+            <div class="preset-row" aria-label="Fraud test scenarios">
+              <span class="mono-strap">PRESET SCENARIOS:</span>
+              <button type="button" class="btn btn--outline" data-fraud-preset="routine">Routine Local Purchase</button>
+              <button type="button" class="btn btn--outline" data-fraud-preset="suspicious">Late-Night New Payee</button>
+              <button type="button" class="btn btn--outline" data-fraud-preset="takeover">SIM-Swap Burst Wire</button>
+            </div>
+
+            <form id="fraud-form" class="wb-grid" novalidate>
+              <div class="wb-inputs">
+                <p class="mono-strap">TRANSACTION TELEMETRY</p>
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="fraud-note">Merchant or Payee Label</label>
+                    <input id="fraud-note" name="merchant_note" type="text" maxlength="80" value="Neighborhood Market" required />
+                  </div>
+                  <div class="field">
+                    <label for="fraud-amount">Transaction Amount</label>
+                    <input id="fraud-amount" name="amount" type="number" min="0.01" max="1000000" step="0.01" value="46.50" required />
+                  </div>
+                  <div class="field">
+                    <label for="fraud-baseline">Typical Monthly Spend</label>
+                    <input id="fraud-baseline" name="monthly_typical_spend" type="number" min="1" max="1000000" step="0.01" value="900" required />
+                  </div>
+                  <div class="field">
+                    <label for="fraud-channel">Payment Rail</label>
+                    <select id="fraud-channel" name="channel">
+                      <option value="card">Card</option>
+                      <option value="mobile_wallet" selected>Mobile Wallet</option>
+                      <option value="ussd">USSD Offline</option>
+                      <option value="bank_transfer">Bank Transfer</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="fraud-velocity">Transactions in Last Hour</label>
+                    <input id="fraud-velocity" name="velocity_last_hour" type="number" min="0" max="500" step="1" value="1" required />
+                  </div>
+                  <div class="field">
+                    <label for="fraud-hour">Local Hour (0–23)</label>
+                    <input id="fraud-hour" name="hour_of_day" type="number" min="0" max="23" step="1" value="14" required />
+                  </div>
+                </div>
+
+                <div class="checkbox-row">
+                  <label class="check-label">
+                    <input id="fraud-new-payee" name="is_new_payee" type="checkbox" />
+                    <span>First-time payee</span>
+                  </label>
+                  <label class="check-label">
+                    <input id="fraud-geo" name="location_mismatch" type="checkbox" />
+                    <span>Region mismatch</span>
+                  </label>
+                  <label class="check-label">
+                    <input id="fraud-device" name="device_changed" type="checkbox" />
+                    <span>Unrecognized device / SIM change</span>
+                  </label>
+                </div>
+
+                <div class="wb-actions">
+                  <button type="submit" class="btn btn--ice">Evaluate Fraud Risk</button>
+                  <span id="fraud-status" class="mono-strap wb-status" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div id="fraud-results" class="wb-results" aria-live="polite">
+                <p class="mono-strap">ANOMALY SCORE &amp; SIGNALS</p>
+                <p class="result-placeholder">Select a preset or enter telemetry to inspect weighted fraud signals.</p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Panel 3: Digital Banking Access -->
+          <div
+            id="panel-inclusion"
+            class="wb-panel"
+            role="tabpanel"
+            aria-labelledby="tab-inclusion"
+            hidden
+          >
+            <form id="inclusion-form" class="wb-grid" novalidate>
+              <div class="wb-inputs">
+                <p class="mono-strap">ACCESS &amp; CONNECTIVITY PROFILE</p>
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="inc-balance">Typical Monthly Balance</label>
+                    <input id="inc-balance" name="monthly_avg_balance" type="number" min="0" max="1000000" step="0.01" value="120" required />
+                  </div>
+                  <div class="field">
+                    <label for="inc-conn">Primary Connectivity</label>
+                    <select id="inc-conn" name="connectivity">
+                      <option value="broadband">Broadband / Wi-Fi</option>
+                      <option value="mobile_3g" selected>Mobile 3G / Intermittent Data</option>
+                      <option value="ussd_sms">Basic Handset (USSD / SMS Only)</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="inc-id">Identity Documentation Tier</label>
+                    <select id="inc-id" name="id_tier">
+                      <option value="national_id">Formal National ID</option>
+                      <option value="community_attestation" selected>Community / Employer Attestation</option>
+                      <option value="unverified">No Formal ID Yet</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="inc-transfers">Monthly P2P / Bill Transfers</label>
+                    <input id="inc-transfers" name="monthly_transfers" type="number" min="0" max="1000" step="1" value="6" required />
+                  </div>
+                </div>
+
+                <div class="checkbox-row">
+                  <label class="check-label">
+                    <input id="inc-cash" name="uses_cash_agents" type="checkbox" checked />
+                    <span>Currently relies on cash-in / cash-out agents</span>
+                  </label>
+                </div>
+
+                <div class="wb-actions">
+                  <button type="submit" class="btn btn--ice">Assess Banking Rail</button>
+                  <span id="inclusion-status" class="mono-strap wb-status" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div id="inclusion-results" class="wb-results" aria-live="polite">
+                <p class="mono-strap">RECOMMENDED ACCESS RAIL</p>
+                <p class="result-placeholder">Submit access parameters to match an inclusive rail and calculate fee savings.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 7: Terms & Inclusion Benchmarks Table -->
+    <section id="terms" class="band band--warm" aria-labelledby="terms-heading">
+      <div class="container">
+        <div class="band-header">
+          <p class="mono-strap" data-rev>TRANSPARENT TERMS &amp; OPERATIONAL THRESHOLDS</p>
+          <h2 id="terms-heading" class="section-title" data-split>
+            Published rules, <em>not fine print.</em>
+          </h2>
+        </div>
+
+        <table class="terms-table">
+          <caption class="sr-only">Aureum inclusion and fraud protection terms</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="mono-strap">Metric</th>
+              <th scope="col" class="mono-strap col-desc">Operational Rule</th>
+              <th scope="col" class="mono-strap col-val">Benchmark</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-rev>
+              <td class="term-name" data-rev>Minimum Account Balance</td>
+              <td class="col-desc" data-rev>No maintenance penalty regardless of monthly balance or irregular deposits</td>
+              <td class="col-val" data-rev>$0.00</td>
+            </tr>
+            <tr data-rev>
+              <td class="term-name" data-rev>Micro-Transfer Settlement</td>
+              <td class="col-desc" data-rev>Flat transparent routing cost across USSD, mobile wallet, and peer rails</td>
+              <td class="col-val" data-rev>$0.15 flat</td>
+            </tr>
+            <tr data-rev>
+              <td class="term-name" data-rev>Fraud Scoring Latency</td>
+              <td class="col-desc" data-rev>Deterministic point evaluation across velocity, rail, and SIM drift</td>
+              <td class="col-val" data-rev>&lt; 12 ms</td>
+            </tr>
+            <tr data-rev>
+              <td class="term-name" data-rev>USSD Payload Footprint</td>
+              <td class="col-desc" data-rev>Works on basic feature phones without mobile data or app-store downloads</td>
+              <td class="col-val" data-rev>&lt; 160 bytes</td>
+            </tr>
+            <tr data-rev>
+              <td class="term-name" data-rev>Emergency Buffer Target</td>
+              <td class="col-desc" data-rev>Standard household stability horizon benchmarked in the Cashflow Analyzer</td>
+              <td class="col-val" data-rev>3.0 months</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Band 8: Native Details FAQ -->
+    <section id="faq" class="band band--paper" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="band-header">
+          <p class="mono-strap" data-rev>FREQUENT QUESTIONS</p>
+          <h2 id="faq-heading" class="section-title" data-split>
+            Plain answers on <em>safety and access.</em>
+          </h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" data-rev>
+            <summary class="faq-summary" data-rev>
+              <span>How does Aureum serve households without broadband or formal credit history?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                Aureum separates access into progressive tiers. Households with basic handsets or intermittent connectivity can transact over offline USSD sessions, while community or employer attestation unlocks starter accounts without punitive minimum-balance fees.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-rev>
+            <summary class="faq-summary" data-rev>
+              <span>Why is the fraud engine deterministic rather than an opaque black box?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                False-positive account freezes disproportionately harm low-buffer users who rely on immediate access to wages. Every Aureum risk score returns the exact weighted signals—amount outlier, hourly burst velocity, off-hour activity, new payee, region mismatch, or SIM change—so users and reviewers know why a step-up check occurred.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-rev>
+            <summary class="faq-summary" data-rev>
+              <span>Does Aureum store sensitive personal banking credentials in the browser?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                No. The Workbench validates bounded numeric and enum inputs strictly through Pydantic schemas on the backend, enforces strict Content-Security-Policy headers, sanitizes text labels, and never embeds third-party trackers or client secrets.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item" data-rev>
+            <summary class="faq-summary" data-rev>
+              <span>What does ten-year fee opportunity cost actually measure?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                Monthly maintenance, overdraft, and remittance fees drain compounding potential as well as immediate cash. Aureum computes the future value of those monthly fees invested at 5% annually over ten years so families can see the true long-horizon cost of hidden fees.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <p class="footer-brand" data-rev>Aur<em class="ice-mark">eum</em></p>
+        <p class="footer-note" data-rev>
+          Quiet infrastructure for personal finance clarity, fraud resilience, and inclusive digital banking access.
+        </p>
+      </div>
+      <div class="footer-col">
+        <p class="mono-strap" data-rev>SECTIONS</p>
+        <ul class="footer-links">
+          <li><a href="#instruments" data-rev>Five Instruments</a></li>
+          <li><a href="#method" data-rev>Four Disciplines</a></li>
+          <li><a href="#workbench" data-rev>Field Workbench</a></li>
+          <li><a href="#terms" data-rev>Published Benchmarks</a></li>
+          <li><a href="#faq" data-rev>FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="mono-strap" data-rev>ASSURANCE</p>
+        <p class="footer-line" data-rev>Strict CSP &amp; Pydantic Input Hygiene</p>
+        <p class="footer-line" data-rev>WCAG AA Contrast &amp; Keyboard Navigation</p>
+        <p class="footer-line" data-rev>Zero Photography · Zero Trackers · Zero Radii</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/static/scripts/app.js"></script>
+</body>
+</html>
